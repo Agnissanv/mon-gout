@@ -3,10 +3,11 @@
     "name":"mon-gout-restaurant",
     "version":"1.0.0",
     "private":true,
-    "scripts":{
-        "dev": "vite",
-        "build": "npx vite build",
-        "preview": "vite preview"
+    "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "postinstall": "chmod +x ./node_modules/.bin/*"
     },
     "dependencies":{
         "lucide-react":"^1.38.0",
